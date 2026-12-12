@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://slkmxaqmbxqvgwckmbqf.supabase.co; base-uri 'none'; form-action 'none'">
+<title>CarLogly</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script src="pages.js" defer></script>
+</head>
+<body data-page="reset">
+<main>
+  <h1>CarLogly</h1>
+  <p id="message"></p>
+  <form id="form" hidden>
+    <label for="p1" id="l1"></label>
+    <input id="p1" type="password" autocomplete="new-password" minlength="8" required>
+    <label for="p2" id="l2"></label>
+    <input id="p2" type="password" autocomplete="new-password" minlength="8" required>
+    <p id="error" role="alert"></p>
+    <button id="save" type="submit"></button>
+  </form>
+</main>
+</body>
+</html>
